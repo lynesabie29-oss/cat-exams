@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student CAT Exam</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f6f8;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            text-align: center;
+        }
+        .question {
+            margin-bottom: 15px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Student CAT Exam</h1>
+
+    <form>
+        <h2>Student Details</h2>
+        <label>Full Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Admission Number:</label><br>
+        <input type="text" name="admission" required><br><br>
+
+        <h2>Questions</h2>
+
+        <div class="question">
+            <p>1. What is the capital of Kenya?</p>
+            <input type="radio" name="q1"> Nairobi<br>
+            <input type="radio" name="q1"> Mombasa<br>
+            <input type="radio" name="q1"> Kisumu<br>
+        </div>
+
+        <div class="question">
+            <p>2. Solve: 5 + 3 = ?</p>
+            <input type="radio" name="q2"> 6<br>
+            <input type="radio" name="q2"> 8<br>
+            <input type="radio" name="q2"> 10<br>
+        </div>
+
+        <div class="question">
+            <p>3. Write a short note about environmental conservation:</p>
+            <textarea rows="4" cols="50"></textarea>
+        </div>
+
+        <br>
+        <button type="submit">Submit Exam</button>
+    </form>
+</div>
+
+</body>
+</html>
